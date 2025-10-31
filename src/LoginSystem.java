@@ -8,7 +8,7 @@ public class LoginSystem {
         System.out.println("Pilih login:");
         System.out.println("1. Admin");
         System.out.println("2. Mahasiswagit");
-        System.out.println("HAHAHAHAHAH");
+        System.out.println("HAHA");
         System.out.print("Masukkan pilihan: ");
         int pilihan = input.nextInt();
         input.nextLine();
